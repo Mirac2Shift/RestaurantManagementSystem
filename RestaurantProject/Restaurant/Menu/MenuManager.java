@@ -1,6 +1,5 @@
-package Restaurant.Menu;
+package Menu;
 import java.util.Scanner;
-import java.util.InputMismatchException;
 
 public class MenuManager{
     private Menu menu;
@@ -85,7 +84,7 @@ public class MenuManager{
             choice = scanner.nextInt();
 
             if(choice>=1 && choice<=hotAppetaizer.length){
-                cart[count] = drinks[choice-1];
+                cart[count] = hotAppetaizer[choice-1];
                 count++;
                 System.out.println("Sepete Eklendi");
             }

@@ -1,4 +1,4 @@
-package Restaurant.Menu;    
+package Menu;    
 
 public abstract class MenuDraft{
 

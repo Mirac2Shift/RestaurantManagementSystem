@@ -1,4 +1,4 @@
-package Restaurant.Menu;
+package Menu;
 
 public class Desserts extends MenuDraft{
     public Desserts(int id, String name, double price, String ingredients){  //kurucu

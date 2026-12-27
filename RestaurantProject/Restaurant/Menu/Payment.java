@@ -1,4 +1,4 @@
-package Restaurant.Menu;
+package Menu;
 import java.util.Scanner;
 public class Payment{
     private String cardType;
